@@ -1,4 +1,4 @@
-package com.sergiecode.apirest.apirest;
+package com.jaburbano.apirest.apirest;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
