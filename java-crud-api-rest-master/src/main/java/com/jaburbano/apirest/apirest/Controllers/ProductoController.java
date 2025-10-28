@@ -1,4 +1,4 @@
-package com.sergiecode.apirest.apirest.Controllers;
+package com.jaburbano.apirest.apirest.Controllers;
 
 import java.util.List;
 
@@ -12,8 +12,8 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.sergiecode.apirest.apirest.Repositories.ProductoRepository;
-import com.sergiecode.apirest.apirest.Entities.Producto;
+import com.jaburbano.apirest.apirest.Entities.Producto;
+import com.jaburbano.apirest.apirest.Repositories.ProductoRepository;
 
 @RestController
 @RequestMapping("/productos")
